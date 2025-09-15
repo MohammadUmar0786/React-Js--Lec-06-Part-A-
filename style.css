@@ -1,0 +1,35 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+#root{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: aliceblue;
+    height: 210px;
+    width: 320px;
+    text-align: center;
+    
+}
+
+button{
+    width: 120px;
+    height: 60px;
+    font-size: 20px;
+    font-weight:bolder;
+    margin: 15px;
+    padding: 5px;
+    background-color: orange;
+}
+
+button:hover{
+    cursor: pointer;
+}
